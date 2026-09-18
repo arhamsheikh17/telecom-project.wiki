@@ -391,7 +391,13 @@ Plotly
 
 # 10. Proposed Architecture
 
-![Rebtel GCP Data Architecture](https://raw.githubusercontent.com/arhamsheikh17/gcp-rebtel-case-study-project/main/DBTCaseStudyArchitecture.drawio.png)
+`<p align="center">
+  <img src="https://github.com/arhamsheikh17/telecom-project/blob/main/DBTCaseStudyArchitecture.drawio.png" width="900">
+</p>
+
+<p align="center">
+  <em>Figure 3 — Proposed GCP-based Rebtel Data Intelligence Platform.</em>
+</p>`
 **Figure 3 — Proposed GCP-based Rebtel Data Intelligence Platform combining data engineering, analytics, and ML fraud detection.**
 
 ---
