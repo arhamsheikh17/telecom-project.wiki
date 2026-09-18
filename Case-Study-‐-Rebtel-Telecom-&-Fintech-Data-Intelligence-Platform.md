@@ -391,7 +391,7 @@ Plotly
 
 # 10. Proposed Architecture
 
-<img width="2551" height="1100" alt="DBTCaseStudyArchitecture drawio" src="https://github.com/user-attachments/assets/0329c79b-0b99-4be6-bfd3-3364b63de012" />
+[<img width="2551" height="1100" alt="DBTCaseStudyArchitecture drawio" src="https://github.com/user-attachments/assets/0329c79b-0b99-4be6-bfd3-3364b63de012" />](https://app.diagrams.net/#G1ielcS9tIiF0xJA1iUQ1svMgj47ko7E-t#%7B%22pageId%22%3A%22FwkQZLWhLwrbW6cmLCsc%22%7D)
 **Figure 3 — Proposed GCP-based Rebtel Data Intelligence Platform combining data engineering, analytics, and ML fraud detection.**
 
 ---
