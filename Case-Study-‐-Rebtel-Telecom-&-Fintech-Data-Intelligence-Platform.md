@@ -401,7 +401,6 @@ The proposed solution is presented in two views: the core data engineering archi
 <p align="center">
   <em>Figure 3 — Proposed GCP-based Rebtel Data Engineering Architecture.</em>
 </p>
-
 This view focuses on the core data platform, including ingestion, storage, BigQuery warehousing, dbt transformations, fact tables, Gold Marts, reporting views, and downstream analytics.
 
 ---
