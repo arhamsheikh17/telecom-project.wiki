@@ -388,19 +388,35 @@ Plotly
 ```
 
 ---
-
 # 10. Proposed Architecture
 
-`<p align="center">
-  <img src="https://github.com/arhamsheikh17/telecom-project/blob/main/DBTCaseStudyArchitecture.drawio.png" width="900">
+The proposed solution is presented in two views: the core data engineering architecture and the extended architecture including the machine learning fraud-detection layer.
+
+## 10.1 Core Data Engineering Architecture
+
+<p align="center">
+  <img src="https://github.com/arhamsheikh17/telecom-project/blob/main/architecture/DBTCaseStudyArchitecture.drawio.png?raw=true" width="900">
 </p>
 
 <p align="center">
-  <em>Figure 3 — Proposed GCP-based Rebtel Data Intelligence Platform.</em>
-</p>`
-**Figure 3 — Proposed GCP-based Rebtel Data Intelligence Platform combining data engineering, analytics, and ML fraud detection.**
+  <em>Figure 3 — Proposed GCP-based Rebtel Data Engineering Architecture.</em>
+</p>
+
+This view focuses on the core data platform, including ingestion, storage, BigQuery warehousing, dbt transformations, fact tables, Gold Marts, reporting views, and downstream analytics.
 
 ---
+
+## 10.2 Extended Architecture with Machine Learning
+
+<p align="center">
+  <img src="https://github.com/arhamsheikh17/telecom-project/blob/main/architecture/DBTCaseStudyArchitectureWithML.png?raw=true" width="900">
+</p>
+
+<p align="center">
+  <em>Figure 4 — Extended Rebtel Data Intelligence Architecture with ML-based fraud detection.</em>
+</p>
+
+This architecture extends the core data platform by connecting the `mart_fraud_prevention` Gold Mart to the machine learning pipeline for feature preparation, model training, evaluation, fraud prediction, and Streamlit-based fraud intelligence.---
 
 # 11. End-to-End Data Flow
 
